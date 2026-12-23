@@ -1,5 +1,12 @@
 # Where’s My Cursor (鼠标在哪里) for Mac
 
+## 适用场景 / Use cases
+
+- Mac 多屏找不到鼠标时用的菜单栏工具：快速移动鼠标会出现卡通拖尾，摇晃鼠标时效果放大，更容易看见指针。免费，不用注册账号。
+- A menu bar tool for finding a lost mouse pointer on a Mac, especially with multiple displays: moving the mouse quickly draws a cartoon trail, and shaking it makes the effect bigger. Free, no account.
+- 系统要求：macOS 14 或更高版本，同时提供 Apple 芯片与 Intel 安装包。官网：https://mouse.lowpower.me/
+- Mac 多屏找不到鼠标的排查方法：https://lowpower.me/guides/mac-find-mouse-multiple-displays/
+
 「鼠标在哪里」（Where’s My Cursor）是一款 **Mac** 菜单栏工具，用来在多块屏幕上找到鼠标。平常慢慢移动时，指针还是系统原来的样子；快速移动时会出现卡通拖尾；剧烈摇晃时，效果会放大，更容易看见。
 
 - 免费下载使用，无需注册账号
