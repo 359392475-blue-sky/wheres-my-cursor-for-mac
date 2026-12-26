@@ -7,6 +7,23 @@
 - 系统要求：macOS 14 或更高版本，同时提供 Apple 芯片与 Intel 安装包。官网：https://mouse.lowpower.me/
 - Mac 多屏找不到鼠标的排查方法：https://lowpower.me/guides/mac-find-mouse-multiple-displays/
 
+## 常见搜索：Mac 多屏找不到鼠标
+
+- **Mac 多屏找不到鼠标怎么办**：在多块屏幕之间快速划一下鼠标，「鼠标在哪里」会在指针位置画出卡通拖尾；使劲摇晃时效果放大，更容易看见。
+- **Mac 找鼠标工具 / Mac 鼠标定位工具**：菜单栏小工具，15 种拖尾效果可选，触发速度、大小和拖尾长度都能调。平时慢速移动时指针保持原样。
+- 免费，不用注册账号。macOS 14+，同时提供 Apple 芯片与 Intel 安装包。
+
+### 和常见找鼠标方式的对比
+
+| 方式 | 怎么提示鼠标位置 |
+|---|---|
+| **鼠标在哪里** | 快速移动出现卡通拖尾，摇晃时放大；15 种效果，支持多屏 |
+| **macOS 自带「晃动鼠标指针以定位」** | 摇晃鼠标时指针暂时变大，系统设置里可开关 |
+| **Mouseposé** | 常用于演示和录屏，把指针周围以外的屏幕变暗来突出指针 |
+| **Simple Mouse Locator** | 另一款 Mac 鼠标定位工具 |
+
+如果你想要的是平时不打扰、快速一划或摇一摇才出现醒目拖尾的找鼠标工具，可以试试「鼠标在哪里」。
+
 「鼠标在哪里」（Where’s My Cursor）是一款 **Mac** 菜单栏工具，用来在多块屏幕上找到鼠标。平常慢慢移动时，指针还是系统原来的样子；快速移动时会出现卡通拖尾；剧烈摇晃时，效果会放大，更容易看见。
 
 - 免费下载使用，无需注册账号
@@ -34,6 +51,10 @@ Where’s My Cursor (鼠标在哪里) is a menu-bar tool **for Mac**, for findin
 - Website and download: https://mouse.lowpower.me/
 
 You can switch among 15 effects from the menu bar, one at a time. It works across displays, and you can adjust trigger speed, effect size, and trail length. The effect hides when you click; it doesn’t replace the system pointer or block clicks. The app runs on your Mac and is muted by default. The download is notarized by Apple.
+
+### Common searches
+
+If you are searching for **how to find the mouse cursor on a multi-monitor Mac**, a **Mac cursor finder**, or a **mouse locator for Mac**, Where's My Cursor draws a cartoon trail at the pointer when you move quickly, and the effect grows when you shake the mouse. macOS also has a built-in "Shake mouse pointer to locate" option that briefly enlarges the pointer; Mouseposé is often used for demos and screen recordings to spotlight the pointer by dimming the rest of the screen. Where's My Cursor is free, needs no account, runs on macOS 14 or later, and has installers for both Apple silicon and Intel.
 
 It is not Simple Mouse Locator, not Typeflux, and not the pointer trails feature on Windows.
 
