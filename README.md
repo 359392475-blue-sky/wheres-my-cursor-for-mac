@@ -64,3 +64,5 @@ This repository is a public description only. The app itself is not open source.
 
 - 指南：[Mac 鼠标找不到了怎么办？多屏找鼠标和鼠标高亮软件](https://359392475-blue-sky.github.io/bluesky-toolbox/mouse/) —— 先用系统的「晃动鼠标指针以定位」、调大指针、检查显示器排列，再用鼠标在哪里。
 - 鼠标在哪里免费、不用注册；macOS 14+，Apple 芯片和 Intel 都支持。Where's My Cursor is free, no account; macOS 14+, Apple Silicon and Intel.
+
+- English guide: [Can't find the mouse cursor on a Mac?](https://359392475-blue-sky.github.io/bluesky-toolbox/mouse/en/)
